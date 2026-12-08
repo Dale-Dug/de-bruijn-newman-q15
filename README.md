@@ -15,6 +15,11 @@ Use the named ZIP under **Assets**, not GitHub’s automatically generated sourc
 
 This is a computer-assisted preprint with disclosed AI assistance. The release check verifies integrity and certificate compatibility, not the analytic proof. The preprint has not been peer reviewed or formalised in a proof assistant.
 
-## Companion paper: Two peaks and a corner
+## Companion paper: Peaks and switches in the Epstein and Davenport–Heilbronn heat pencils
 
-[Two peaks and a corner in the de Bruijn–Newman threshold for discriminant −15](https://doi.org/10.5281/zenodo.24920525) is a separate preprint on the weighted family, not a revision of the original Q15 paper. It certifies the two peaks and the corner and identifies the last nonreal zeros over all heights through weight e ≈ 0.951816. A later crossing is certified only within the stated height range. The Zenodo record includes the paper, source, certificate archive and replay instructions.
+- [Zenodo v1.4.0: paper, LaTeX source and certificates](https://doi.org/10.5281/zenodo.24962821)
+- [Earlier version: Two peaks and a corner in the de Bruijn–Newman threshold for discriminant −15](https://doi.org/10.5281/zenodo.24920525)
+
+The expanded paper studies which nonreal zeros are last to reach the real axis as the mixing weight changes. It treats both the discriminant −15 Epstein pencil and the conductor-five Davenport–Heilbronn pencil. It is a companion to the original fixed-weight Q15 result above, not a replacement for it.
+
+Start with `Reader_Guide.md` on Zenodo. The Complete ZIP contains the SHA-256 manifest, and the individual archive READMEs give the replay instructions.
