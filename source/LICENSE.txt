@@ -1,0 +1,31 @@
+Copyright (c) 2026 Dale James Raymond
+
+An exact positive de Bruijn-Newman constant for an Epstein zeta function
+Public release 1.0.0, 2 December 2026
+Author ORCID: https://orcid.org/0009-0001-1682-8529
+
+The original material in this public release, including the manuscript,
+LaTeX source, figures, documentation, certificate programs and numerical
+data, is licensed under the Creative Commons Attribution 4.0 International
+Public License (CC BY 4.0), to the extent of the rights held by the author.
+
+Licence: https://creativecommons.org/licenses/by/4.0/
+Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+The complete legal text is included in LICENSES/CC-BY-4.0.txt.
+
+When sharing licensed material, retain appropriate author attribution and
+the licence notice, link to the licence and indicate modifications as
+required by the licence. No additional restriction is added to CC BY 4.0.
+
+Suggested citation:
+Raymond, Dale James (2026). An exact positive de Bruijn-Newman constant for
+an Epstein zeta function. Preprint, public release 1.0.0, 2 December 2026.
+
+Any separately identified third-party material retains its existing terms.
+External software dependencies remain governed by their own licences.
+This notice grants no rights in withheld files and does not restrict uses
+permitted by copyright exceptions, limitations or the public domain.
+The standard licence's warranty disclaimer and other terms apply.
+
+The Creative Commons legal text itself is dedicated by Creative Commons
+to the public domain under CC0.

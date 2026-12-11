@@ -23,3 +23,9 @@ This is a computer-assisted preprint with disclosed AI assistance. The release c
 The expanded paper studies which nonreal zeros are last to reach the real axis as the mixing weight changes. It treats both the discriminant −15 Epstein pencil and the conductor-five Davenport–Heilbronn pencil. It is a companion to the original fixed-weight Q15 result above, not a replacement for it.
 
 Start with `Reader_Guide.md` on Zenodo. The Complete ZIP contains the SHA-256 manifest, and the individual archive READMEs give the replay instructions.
+
+## Checker source for reviewers
+
+Start with the [paper-to-code map](REVIEW_MAP.md) for line links. The [source tree](source/) contains byte-for-byte copies of selected public checker and consumer code. No certificate arrays, receipts, archives or bundled runtimes are in this tree. Follow the Zenodo release's reproducibility guide for executable checks.
+
+Run `python3 check_source.py` to verify the mirror's [source manifest](SOURCE_MANIFEST.json), or pass the pinned Zenodo ZIP as an argument to compare every file against its archive member. This checks source identity, not the proof or numerical replay.

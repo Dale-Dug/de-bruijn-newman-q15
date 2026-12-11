@@ -1,0 +1,161 @@
+{
+  "doi": "10.5281/zenodo.24741562",
+  "archive": "Exact_Newman_Constant_Q15.zip",
+  "archive_sha256": "6359dd1aeedce60c1bffbfbec2af0ef1ba3087052dd0a0907f7a547936f1ddce",
+  "files": {
+    "source/LICENSE.txt": {
+      "members": [
+        "Exact_Newman_Constant_Q15/LICENSE.txt"
+      ],
+      "sha256": "86eb0f6f1e678f084b0b93c8ae8cfe9e52dab252ef162dff7cb6cc4cb147a03a",
+      "bytes": 1543
+    },
+    "source/LICENSES/CC-BY-4.0.txt": {
+      "members": [
+        "Exact_Newman_Constant_Q15/LICENSES/CC-BY-4.0.txt"
+      ],
+      "sha256": "6dac255b5ac86c1ab76998594d5976eec94c70c7acce17e5294818aa5f22565c",
+      "bytes": 18616
+    },
+    "source/check_public_certificates.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/check_public_certificates.py"
+      ],
+      "sha256": "07747bc281a47583eacb945fa9135ef08bc51d22c5398c0682fbb6b7e64416f5",
+      "bytes": 33651
+    },
+    "source/evidence/counterfeit_q/certification/initial_strip_certificate.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/certification/initial_strip_certificate.py"
+      ],
+      "sha256": "1982561eb36c5ac28077fcfa843e0bfe69177fad6a1058592fe56e1fd2da1323",
+      "bytes": 3264
+    },
+    "source/evidence/counterfeit_q/claude_20261202/ball.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/claude_20261202/ball.py"
+      ],
+      "sha256": "5cfc17e9924241e9bd7178199f216cfd45dae84c1226c7a6a5beacdb15f37a6c",
+      "bytes": 4179
+    },
+    "source/evidence/counterfeit_q/claude_20261202/decimal_check.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/claude_20261202/decimal_check.py"
+      ],
+      "sha256": "217230f8f594929358b100c57e69628ef4462ac42a5074363acf581b033f9a9e",
+      "bytes": 2171
+    },
+    "source/evidence/counterfeit_q/claude_20261202/qcert.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/claude_20261202/qcert.py"
+      ],
+      "sha256": "4af303607481c95d0e7466488e7df5e3a26f9e9dcaff2451dceac221c554f598",
+      "bytes": 10827
+    },
+    "source/evidence/counterfeit_q/claude_20261202/qcert_complex.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/claude_20261202/qcert_complex.py"
+      ],
+      "sha256": "28e315724c58842356735256c3686294075c800ccc726546febbf1f9e65c2334",
+      "bytes": 6217
+    },
+    "source/evidence/counterfeit_q/claude_20261202/test_ball.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/claude_20261202/test_ball.py"
+      ],
+      "sha256": "b0bd436f593530296efafb70c5b34f1102c11de5fb8b968a9eda18f11ea086e4",
+      "bytes": 3569
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/claude_audit/audit_exact.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/claude_audit/audit_exact.py"
+      ],
+      "sha256": "85bf6d8202c59c6773ad8604a0b7834c3272a665c94ccc1b3ef691ecea47d474",
+      "bytes": 8238
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_fft_quadrature.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_fft_quadrature.py"
+      ],
+      "sha256": "4543f4b1362e646b5e514fc8902570c3019780a1de65d8bb5d423707e695e168",
+      "bytes": 6301
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_t219_800_low_remainder.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_t219_800_low_remainder.py"
+      ],
+      "sha256": "8cbe6667867c23d13f2953d5a3e5c443f764587039a854f32ca059329ba7b610",
+      "bytes": 8976
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_t219_800_moving_disks.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/finite_bridge/certify_t219_800_moving_disks.py"
+      ],
+      "sha256": "a6d450528de0018b5afc4735200c07184b717c9022f0cff929e9d401d838d7f5",
+      "bytes": 12209
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/global_route/certify_smoothed_arithmetic.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/global_route/certify_smoothed_arithmetic.py"
+      ],
+      "sha256": "e8bfbd8469c7215d68e92114646035f079a177ebf63299a0304a652afdbf3165",
+      "bytes": 8584
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/tail_analytic/check_heated_afe_constants.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/tail_analytic/check_heated_afe_constants.py"
+      ],
+      "sha256": "4d863c736581a48d87fd9d61e67406eee9d86c2c5a2387abeb0a5c7958c5165c",
+      "bytes": 4270
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/validated_fft/certify_fft_bridge.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/validated_fft/certify_fft_bridge.py"
+      ],
+      "sha256": "48ec0c212adc513dd94ad78b5e2f81660bc9ff6c176674329155eb4e68f253f4",
+      "bytes": 10192
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/validated_fft/check_fft_error_and_interpolation.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/validated_fft/check_fft_error_and_interpolation.py"
+      ],
+      "sha256": "4888872eded4dc057df54e4b338ea546da7a430285fb489c6612f4b5453f47a8",
+      "bytes": 4266
+    },
+    "source/evidence/counterfeit_q/continuation_20261202/validated_fft/theta_kernel.cpp": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/continuation_20261202/validated_fft/theta_kernel.cpp"
+      ],
+      "sha256": "3a4dda0b88920a00807f062a8229724e94685accdb423af993451f15ebfe0ac9",
+      "bytes": 9783
+    },
+    "source/evidence/counterfeit_q/verification/certify_q15_collision.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/verification/certify_q15_collision.py"
+      ],
+      "sha256": "3a4e4c269bdea9c202d5e0696ad807f3ecd1e8587659e107e20ec3a37af057fb",
+      "bytes": 6399
+    },
+    "source/evidence/counterfeit_q/verification/certify_q15_moving_disks.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/evidence/counterfeit_q/verification/certify_q15_moving_disks.py"
+      ],
+      "sha256": "4133c43fba6d57562b53bf50b9e5a451c3bff7aa8283c19e45a56156e4ff1d28",
+      "bytes": 11473
+    },
+    "source/journal_collision.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/journal_collision.py"
+      ],
+      "sha256": "d8e94e6f4d6beb1a3dd990ffb3bb36ed61e9c6eb377c1fe05ad121436e99d222",
+      "bytes": 6593
+    },
+    "source/verify_release.py": {
+      "members": [
+        "Exact_Newman_Constant_Q15/verify_release.py"
+      ],
+      "sha256": "87712f9d8fde87fe047e9495d6ce76b722323febc98b0b7adfbeb29a4d6c6320",
+      "bytes": 6318
+    }
+  }
+}
